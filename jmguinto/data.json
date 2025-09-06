@@ -1,0 +1,37 @@
+[
+    {
+        "activity": "Running",
+        "duration": 30,
+        "weight": 90,
+        "calories": 441.00000000000006,
+        "date": "2025-09-06 14:54:45"
+    },
+    {
+        "activity": "Running",
+        "duration": 50,
+        "weight": 90,
+        "calories": 735.0000000000001,
+        "date": "2025-09-06 14:57:45"
+    },
+    {
+        "date": "2025-09-06 15:05",
+        "activity": "Running",
+        "duration": 30,
+        "weight": 89,
+        "calories": 436.1
+    },
+    {
+        "date": "2025-09-06 15:13",
+        "activity": "Swimming",
+        "duration": 60,
+        "weight": 80,
+        "calories": 640
+    },
+    {
+        "date": "2025-09-06 15:14",
+        "activity": "Running",
+        "duration": 50,
+        "weight": 100,
+        "calories": 816.6666666666667
+    }
+]
